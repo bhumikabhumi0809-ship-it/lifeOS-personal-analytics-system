@@ -36,7 +36,7 @@ A personal analytics platform designed to track productivity, habits, goals, and
 ## Installation
 
 ```bash
-git clone https://github.com/bhumikabhumi0809-ship-it/lifeOS-personal-analytics-system.git
+git clone https://github.com/bhumikaputtamuniyappalifeOS-personal-analytics-system.git
 ```
 
 ```bash
