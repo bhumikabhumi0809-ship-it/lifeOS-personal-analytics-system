@@ -1,0 +1,285 @@
+<!-- FULL UPDATED index.html -->
+
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8" />
+
+  <meta
+    name="viewport"
+    content="
+      width=device-width,
+      initial-scale=1.0
+    "
+  />
+
+  <title>
+
+    AI Personal Analytics
+
+  </title>
+
+  <!-- FONT -->
+
+  <link
+    rel="preconnect"
+    href="https://fonts.googleapis.com"
+  >
+
+  <link
+    rel="preconnect"
+    href="https://fonts.gstatic.com"
+    crossorigin
+  >
+
+  <link
+    href="
+      https://fonts.googleapis.com/css2?
+      family=Inter:wght@300;400;500;600;700;800&
+      display=swap
+    "
+    rel="stylesheet"
+  >
+
+  <!-- ICONS -->
+
+  <link
+    rel="stylesheet"
+    href="
+      https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css
+    "
+  />
+
+  <!-- CSS -->
+
+  <link
+    rel="stylesheet"
+    href="./style.css"
+  />
+
+</head>
+
+<body>
+
+  <!-- APP -->
+
+  <div class="app-layout">
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+
+      <div class="logo">
+
+        <h1>
+
+          Life OS
+
+        </h1>
+
+        <p>
+
+          Personal Analytics
+          Dashboard
+
+        </p>
+
+      </div>
+
+      <!-- NAV -->
+
+      <nav>
+
+        <button
+          class="
+            nav-btn
+            active
+          "
+          data-page="dashboard"
+        >
+
+          <i class="fa-solid fa-chart-line"></i>
+
+          Dashboard
+
+        </button>
+
+        <button
+          class="nav-btn"
+          data-page="expense"
+        >
+
+          <i class="fa-solid fa-wallet"></i>
+
+          Finance
+
+        </button>
+
+        <button
+          class="nav-btn"
+          data-page="wellness"
+        >
+
+          <i class="fa-solid fa-heart-pulse"></i>
+
+          Wellness
+
+        </button>
+
+        <button
+          class="nav-btn"
+          data-page="mood"
+        >
+
+          <i class="fa-solid fa-face-smile"></i>
+
+          Mood
+
+        </button>
+
+        <button
+          class="nav-btn"
+          data-page="productivity"
+        >
+
+          <i class="fa-solid fa-bolt"></i>
+
+          Productivity
+
+        </button>
+
+        <button
+          class="nav-btn"
+          data-page="sleep"
+        >
+
+          <i class="fa-solid fa-bed"></i>
+
+          Sleep
+
+        </button>
+
+      </nav>
+
+    </aside>
+
+    <!-- MAIN -->
+
+    <main class="main-content">
+
+      <!-- TOPBAR -->
+
+      <div class="topbar">
+
+        <div class="topbar-left">
+
+          <h2 id="pageTitle">
+
+            Dashboard
+
+          </h2>
+
+        </div>
+
+        <div class="topbar-right">
+
+          <!-- DATE -->
+
+          <div class="date-container">
+
+            <span id="currentDateText">
+
+              Today
+
+            </span>
+
+            <button id="calendarToggle">
+
+              📅
+
+            </button>
+
+            <input
+              type="date"
+              id="globalDatePicker"
+            >
+
+          </div>
+
+          <!-- THEME -->
+
+          <button id="themeToggle">
+
+            🌙
+
+          </button>
+
+        </div>
+
+      </div>
+
+      <!-- APP CONTENT -->
+
+      <div id="app"></div>
+
+    </main>
+
+  </div>
+
+  <!-- FLOATING ACTION BUTTON -->
+
+  <div class="fab-container">
+
+    <button id="mainFab">
+
+      +
+
+    </button>
+
+    <div class="fab-menu">
+
+      <button data-module="expense">
+
+        💰 Expense
+
+      </button>
+
+      <button data-module="wellness">
+
+        🏃 Wellness
+
+      </button>
+
+      <button data-module="mood">
+
+        😊 Mood
+
+      </button>
+
+      <button data-module="productivity">
+
+        🎯 Focus
+
+      </button>
+
+    </div>
+
+  </div>
+
+  <!-- APEX CHARTS -->
+
+  <script src="https://cdn.jsdelivr.net/npm/apexcharts"></script>
+
+  <!-- APP -->
+
+  <script
+    type="module"
+    src="./app.js"
+  ></script>
+
+</body>
+
+</html>

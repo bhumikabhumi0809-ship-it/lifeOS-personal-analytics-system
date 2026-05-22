@@ -1,0 +1,172 @@
+[
+  {
+    "name":"Pizza",
+    "serving":"2 slices",
+    "protein":14,
+    "carbs":34,
+    "fat":15,
+    "calories":323
+  },
+
+  {
+    "name":"Chicken Rice",
+    "serving":"1 plate",
+    "protein":32,
+    "carbs":45,
+    "fat":12,
+    "calories":416
+  },
+
+  {
+    "name":"Salad",
+    "serving":"1 bowl",
+    "protein":5,
+    "carbs":10,
+    "fat":6,
+    "calories":114
+  },
+
+  {
+    "name":"Burger",
+    "serving":"1 burger",
+    "protein":20,
+    "carbs":35,
+    "fat":22,
+    "calories":418
+  },
+
+  {
+    "name":"Pasta",
+    "serving":"1 bowl",
+    "protein":12,
+    "carbs":58,
+    "fat":11,
+    "calories":387
+  },
+
+  {
+    "name":"Protein Shake",
+    "serving":"1 shake",
+    "protein":30,
+    "carbs":10,
+    "fat":4,
+    "calories":196
+  },
+
+  {
+    "name":"Apple",
+    "serving":"1 medium",
+    "protein":0,
+    "carbs":25,
+    "fat":0,
+    "calories":100
+  },
+
+  {
+    "name":"Banana",
+    "serving":"1 medium",
+    "protein":1,
+    "carbs":27,
+    "fat":0,
+    "calories":112
+  },
+
+  {
+    "name":"Eggs",
+    "serving":"2 eggs",
+    "protein":13,
+    "carbs":1,
+    "fat":11,
+    "calories":155
+  },
+
+  {
+    "name":"Oats",
+    "serving":"1 cup",
+    "protein":10,
+    "carbs":54,
+    "fat":5,
+    "calories":301
+  },
+
+  {
+    "name":"Sushi",
+    "serving":"8 pieces",
+    "protein":14,
+    "carbs":30,
+    "fat":7,
+    "calories":239
+  },
+
+  {
+    "name":"Fries",
+    "serving":"1 medium pack",
+    "protein":4,
+    "carbs":48,
+    "fat":18,
+    "calories":370
+  },
+
+  {
+    "name":"Ice Cream",
+    "serving":"1 cup",
+    "protein":4,
+    "carbs":31,
+    "fat":16,
+    "calories":284
+  },
+
+  {
+    "name":"Steak",
+    "serving":"200g",
+    "protein":35,
+    "carbs":0,
+    "fat":29,
+    "calories":401
+  },
+
+  {
+    "name":"Coffee",
+    "serving":"1 latte",
+    "protein":3,
+    "carbs":10,
+    "fat":4,
+    "calories":92
+  },
+
+  {
+    "name":"Avocado Toast",
+    "serving":"2 slices",
+    "protein":8,
+    "carbs":24,
+    "fat":18,
+    "calories":274
+  },
+
+  {
+    "name":"Paneer Curry",
+    "serving":"1 bowl",
+    "protein":20,
+    "carbs":18,
+    "fat":30,
+    "calories":414
+  },
+
+  {
+    "name":"Biryani",
+    "serving":"1 plate",
+    "protein":26,
+    "carbs":68,
+    "fat":27,
+    "calories":619
+  },
+
+  {
+    "name":"Smoothie",
+    "serving":"1 glass",
+    "protein":6,
+    "carbs":38,
+    "fat":6,
+    "calories":226
+  }
+]
